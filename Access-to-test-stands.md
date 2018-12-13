@@ -5,9 +5,9 @@ There are currently test stands set up at:
 
 If you would like to access one of the Gen0 test stands, please provide the following information to Ales.
 
-# Test Stand Scheduling
+# Test Stand Reservations
 
-There are two Google Calendars set up for scheduling access to the Gen0 test stands.
+There are two Google Calendars set up for scheduling reservations for the Gen0 test stands.
 
 Test Stand | Link | Share ID
 -----------|------|---------
