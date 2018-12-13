@@ -19,6 +19,8 @@ In order to reserve access to the test stand, create an event on your own Google
 - If your event does conflict with an existing reservation, it will be automatically rejected and you will be notified.
 - If you make a mistake or no longer require a reservation, deleting the event will remove it from all calendars.
 
+Consider adding the calendar Share IDs as Google Contacts to make your life easier.
+
 **If you need to continue using the test stands beyond your reservation, create a new reservation or modify your existing event!**
 **Do not use the test stands if you are not able to obtain a reservation, you will interfere with someone else's work.**
 
