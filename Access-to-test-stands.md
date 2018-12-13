@@ -11,8 +11,8 @@ There are two Google Calendars set up for scheduling access to the Gen0 test sta
 
 Test Stand | Link | Share ID
 -----------|------|---------
-Madison    | [Add Calendar](https://calendar.google.com/calendar?cid=d2lzYy5lZHVfdHN1aWxrYmQ3N2xhcXNycnJuaTFkYnNxOHNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) | wisc.edu_tsuilkbd77laqsrrrni1dbsq8s@group.calendar.google.com 
-CERN       | [Add Calendar](https://calendar.google.com/calendar?cid=d2lzYy5lZHVfamNnYmNxcGZqb2JkYXNwYmM3OTAwMW5naDhAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) | wisc.edu_jcgbcqpfjobdaspbc79001ngh8@group.calendar.google.com
+Madison    | [Calendar](https://calendar.google.com/calendar?cid=d2lzYy5lZHVfdHN1aWxrYmQ3N2xhcXNycnJuaTFkYnNxOHNAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) | wisc.edu_tsuilkbd77laqsrrrni1dbsq8s@group.calendar.google.com 
+CERN       | [Calendar](https://calendar.google.com/calendar?cid=d2lzYy5lZHVfamNnYmNxcGZqb2JkYXNwYmM3OTAwMW5naDhAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) | wisc.edu_jcgbcqpfjobdaspbc79001ngh8@group.calendar.google.com
 
 In order to reserve access to the test stand, create an event on your own Google Calendar for the time period you wish to reserve, and invite the Share ID of the appropriate calendar as a guest to the event.
 - If your event does not conflict with an existing reservation, the invitation will be automatically accepted and appear on the appropriate calendar.
