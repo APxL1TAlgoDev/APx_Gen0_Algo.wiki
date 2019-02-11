@@ -21,7 +21,8 @@ sed -i 's/null_algo_unpacked/pf_algo_unpacked/g' ruckus.tcl
 mkdir -p ../build
 make
 ```
-Check out the software
+
+Check out the software:
 ```
 cd $APX_BASE_DIR
 git clone https://github.com/APxL1TAlgoDev/APx_Gen0_SW
