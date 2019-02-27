@@ -81,14 +81,14 @@ In order to upload your previously prepared input test vector (that you copied t
 
 ./upload_inputs <card_ID> <input_test_vector>
 
-e.g. ./upload_input 0 inputs_layer2.txt
+e.g. ./upload_input 2 inputs_layer2.txt
 
 
 In order to download output test vector:
 
 ./download_outputs <card_ID> <output_test_vector>
 
-e.g. ./download_outputs 0 outputs_layer2.txt
+e.g. ./download_outputs 2 outputs_layer2.txt
 
 outputs_layer2.txt will get stored under data directory.
 
